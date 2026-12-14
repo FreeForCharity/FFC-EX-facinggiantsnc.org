@@ -195,7 +195,7 @@ export type SiteConfig = {
 
 export const siteConfig: SiteConfig = {
   name: 'Facing Giants',
-  tagline: 'Facing Giants',
+  tagline: 'Empowering the Next Generation',
   mission:
     'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis on empowering the Next Generation.',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead.
@@ -209,7 +209,7 @@ export const siteConfig: SiteConfig = {
   twitterHandle: '',
   contactEmail: 'information@facinggiantsnc.org',
   keywords: ['Facing Giants'],
-  themeColor: '#ffffff',
+  themeColor: '#000000',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [
     { label: 'Facebook', href: 'https://www.facebook.com/FacingGiantsNC/' },

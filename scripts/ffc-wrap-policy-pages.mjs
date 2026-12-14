@@ -155,6 +155,13 @@ export function liftRelativeUrls(html, depth) {
     )
     .replace(/(\sstyle=)(?:"([^"]*)"|'([^']*)')/gi, (m, a, dq, sq) =>
       dq !== undefined ? `${a}"${liftCssUrls(dq, up)}"` : `${a}'${liftCssUrls(sq, up)}'`,
+    )
+    // WordPress' importmap (@wordpress/interactivity runs the phone menu)
+    // holds "./wp-content/..." paths that resolve against the page, so they
+    // must climb too.
+    .replace(
+      /(<script\b[^>]*type=["']importmap["'][^>]*>)([\s\S]*?)(<\/script>)/gi,
+      (m, a, json, z) => a + json.replace(/":"\.\/(?!\.)/g, `":"${up}`) + z,
     );
 }
 
@@ -188,7 +195,7 @@ export function wrapPolicyPage(shellHtml, policyHtml, route, depthOverride) {
   if (!body || !region) return null;
   const block =
     `<div id="${WRAP_MARKER}" style="max-width:860px;margin:40px auto;padding:0 20px;` +
-    `line-height:1.7">${body}</div>`;
+    `line-height:1.7;overflow-wrap:anywhere">${body}</div>`;
   // Lift only the shell's own URLs; the policy body's links are root-relative.
   let out =
     liftRelativeUrls(shell.slice(0, region[0]), depth) +

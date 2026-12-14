@@ -194,8 +194,8 @@ export type SiteConfig = {
 }
 
 export const siteConfig: SiteConfig = {
-  name: '| Facing Giants',
-  tagline: '| Facing Giants',
+  name: 'Facing Giants',
+  tagline: 'Facing Giants',
   mission:
     'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis being on empowering the Next Generation Join us for Ou ...',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead.
@@ -207,13 +207,13 @@ export const siteConfig: SiteConfig = {
     'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis being on empowering the Next Generation Join us for Ou ...',
   url: 'https://freeforcharity.github.io',
   twitterHandle: '',
-  contactEmail: '',
-  keywords: ['| Facing Giants'],
+  contactEmail: 'information@facinggiantsnc.org',
+  keywords: ['Facing Giants'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [],
   ein: '',
-  phone: { display: '', tel: '' },
+  phone: { display: '(910) 658-6100', tel: '+19106586100' },
   addresses: [],
   taxStatusLabel: '',
   guidestar: { sealUrl: '', profileUrl: '', directProfileUrl: '' },
@@ -225,17 +225,7 @@ export const siteConfig: SiteConfig = {
   // parentOrg is intentionally unset: this template is for standalone
   // charities by default. Set it only for a genuine "a project of"
   // fiscal-sponsorship relationship.
-  pending: [
-    'email',
-    'phone',
-    'address',
-    'ein',
-    'guidestar',
-    'social',
-    'team',
-    'donationUrl',
-    'volunteerUrl',
-  ],
+  pending: ['address', 'ein', 'guidestar', 'social', 'team', 'donationUrl', 'volunteerUrl'],
 }
 
 function configuredBasePath(): string {

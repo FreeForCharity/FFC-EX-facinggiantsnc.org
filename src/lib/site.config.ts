@@ -226,7 +226,10 @@ export const siteConfig: SiteConfig = {
       mapUrl: 'https://www.google.com/maps/search/?api=1&query=Lillington%2C+NC',
     },
   ],
-  taxStatusLabel: 'a US 501c3 Non Profit',
+  // Blank on purpose: the IRS auto-revoked EIN 82-2161601 on 15 Feb 2026 (revocation
+  // list, posted 12 May 2026; not in Pub 78), so the copy must not claim 501(c)(3)
+  // status or tax-deductible donations until it is reinstated.
+  taxStatusLabel: '',
   guidestar: { sealUrl: '', profileUrl: '', directProfileUrl: '' },
   supportedBy: {
     name: 'Free For Charity',

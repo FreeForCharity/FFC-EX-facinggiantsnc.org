@@ -197,25 +197,36 @@ export const siteConfig: SiteConfig = {
   name: 'Facing Giants',
   tagline: 'Facing Giants',
   mission:
-    'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis being on empowering the Next Generation Join us for Ou ...',
+    'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis on empowering the Next Generation.',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead.
-  donationUrl: '',
-  volunteerUrl: '',
+  donationUrl: 'https://facinggiantsnc.org/donate/',
+  volunteerUrl: 'https://facinggiantsnc.org/53245-2/yel/volunteer/',
   description:
-    'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis being on empowering the Next Generation Join us for Ou ...',
+    'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis on empowering the Next Generation.',
   shortDescription:
-    'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis being on empowering the Next Generation Join us for Ou ...',
+    'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis on empowering the Next Generation.',
   url: 'https://freeforcharity.github.io',
   twitterHandle: '',
   contactEmail: 'information@facinggiantsnc.org',
   keywords: ['Facing Giants'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
-  social: [],
-  ein: '',
+  social: [
+    { label: 'Facebook', href: 'https://www.facebook.com/FacingGiantsNC/' },
+    { label: 'Instagram', href: 'https://www.instagram.com/facinggiantsnc/' },
+    { label: 'X (Twitter)', href: 'https://twitter.com/facinggiantsnc' },
+    { label: 'YouTube', href: 'https://www.youtube.com/channel/UC10CGfFHfd3t-PD6Aua_rsw' },
+  ],
+  ein: '82-2161601',
   phone: { display: '(910) 658-6100', tel: '+19106586100' },
-  addresses: [],
-  taxStatusLabel: '',
+  addresses: [
+    {
+      label: 'Location',
+      lines: ['Lillington, NC'],
+      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Lillington%2C+NC',
+    },
+  ],
+  taxStatusLabel: 'a US 501c3 Non Profit',
   guidestar: { sealUrl: '', profileUrl: '', directProfileUrl: '' },
   supportedBy: {
     name: 'Free For Charity',
@@ -225,7 +236,7 @@ export const siteConfig: SiteConfig = {
   // parentOrg is intentionally unset: this template is for standalone
   // charities by default. Set it only for a genuine "a project of"
   // fiscal-sponsorship relationship.
-  pending: ['address', 'ein', 'guidestar', 'social', 'team', 'donationUrl', 'volunteerUrl'],
+  pending: ['guidestar', 'team'],
 }
 
 function configuredBasePath(): string {

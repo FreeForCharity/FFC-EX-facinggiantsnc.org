@@ -8,7 +8,7 @@ def bump(k): counts[k] = counts.get(k, 0) + 1
 DONATE = ('<div class="entry-content">\n<p style="text-align:center">Donate towards one of our many programs!</p>\n'
           '<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" style="text-align:center">'
           '<input type="hidden" name="cmd" value="_s-xclick" /><input type="hidden" name="hosted_button_id" value="JSJ3BNSLX4M4A" />'
-          '<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="Donate with PayPal button" />'
+          '<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="Donate with PayPal button" style="display:inline-block;width:147px!important;max-width:100%;height:auto!important;border:0" />'
           '</form>\n')
 FOOTCSS = '<style id="ffc-fg-footer">#ffc-standard-footer{background:#000!important;color:#fff!important;font-family:Abel,sans-serif!important}</style>'
 for p in root.rglob('*.html'):

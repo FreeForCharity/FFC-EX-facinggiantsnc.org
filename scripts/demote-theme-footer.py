@@ -8,7 +8,7 @@ one and missed the policy links. The class stays, so the theme CSS still applies
 """
 import pathlib, sys
 
-OPEN = b'<footer class="site-footer"'
+OPEN = b'<footer id="colophon" class="site-footer'
 root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else 'public')
 changed = 0
 for f in root.rglob('*.html'):
@@ -19,7 +19,7 @@ for f in root.rglob('*.html'):
     j = b.find(b'</footer>', i)
     if j < 0:
         continue
-    b = b[:i] + b'<div class="site-footer"' + b[i + len(OPEN):j] + b'</div>' + b[j + len(b'</footer>'):]
+    b = b[:i] + b'<div id="colophon" class="site-footer' + b[i + len(OPEN):j] + b'</div>' + b[j + len(b'</footer>'):]
     f.write_bytes(b)
     changed += 1
 print(f'{changed} files changed')

@@ -205,7 +205,7 @@ export const siteConfig: SiteConfig = {
     'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis on empowering the Next Generation.',
   shortDescription:
     'A Western Harnett Non-Profit Organization dedicated to building a stronger community with an emphasis on empowering the Next Generation.',
-  url: 'https://freeforcharity.github.io',
+  url: 'https://facinggiantsnc.org',
   twitterHandle: '',
   contactEmail: 'information@facinggiantsnc.org',
   keywords: ['Facing Giants'],

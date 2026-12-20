@@ -21,7 +21,7 @@ Contact: mailto:information@facinggiantsnc.org
 
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-facinggiantsnc.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-facinggiantsnc.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-facinggiantsnc.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-facinggiantsnc.org/security-acknowledgements
+Canonical: https://facinggiantsnc.org/.well-known/security.txt
+Canonical: https://facinggiantsnc.org/security.txt
+Policy: https://facinggiantsnc.org/vulnerability-disclosure-policy
+Acknowledgments: https://facinggiantsnc.org/security-acknowledgements
